@@ -36,3 +36,15 @@ This project implements a simple custom tokenizer in JavaScript. It uses a vocab
 - a-z (lowercase letters)
 - Common punctuation: . , ! ? ; : ( ) " ' -
 
+
+**output examples Example:**
+
+Original : Hello world! I want to go to the park.
+Encoded  : [
+  108, 105, 112, 112, 115, 123,
+  115, 118, 112, 104, 129, 109,
+   93,   3,  49,   3,   1, 116,
+  101, 118, 111, 127
+]
+Decoded  : helloworld! i want to go to the park.
+
